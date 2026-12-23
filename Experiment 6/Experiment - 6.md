@@ -87,6 +87,7 @@ Where,
 8. Draw the waveforms on graph sheets with the same time axis.
 
 ## MODEL GRAPH:
+<img width="1290" height="845" alt="image" src="https://github.com/user-attachments/assets/ae9bc6b4-92aa-4e3c-bc92-156c9b668d7c" />
 
 - **V<sub>C</sub> (emitter):** sawtooth (exponential rise from V<sub>V</sub> to V<sub>P</sub>, then a fast fall)
 - **V<sub>B1</sub>:** sharp positive trigger pulses, one each time the capacitor discharges
