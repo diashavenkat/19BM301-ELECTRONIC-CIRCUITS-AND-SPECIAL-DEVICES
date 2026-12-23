@@ -78,7 +78,8 @@ A NPN function transistor consist of a silicon (or germanium) crystal in which a
 
 
 ## MODEL GRAPH 
-<img width="771" height="315" alt="image" src="https://github.com/user-attachments/assets/ce852cd9-2ebc-4f19-b86f-fecbe4c35a81" />
+<img width="1205" height="447" alt="image" src="https://github.com/user-attachments/assets/87850285-1bf1-40cc-839f-73174c747e92" />
+
 
 ## CALCULATION OF h PARAMETERS:
 
