@@ -90,7 +90,8 @@ Where:
 | 7 | 0.7 | 15.8 | 4.2 | 28.0 |
 
 ## Model Graph
-<img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
+<img width="1217" height="682" alt="image" src="https://github.com/user-attachments/assets/35821f02-4555-4132-b809-f0eb9d64fe9f" />
+
 
 ## Graph (plotted from observed readings)
 
