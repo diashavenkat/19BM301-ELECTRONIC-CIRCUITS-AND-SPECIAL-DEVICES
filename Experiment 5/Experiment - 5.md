@@ -93,7 +93,7 @@ $$\%\ \text{error} = \frac{f_{theo}-f_{prac}}{f_{theo}}\times100 = \frac{94.8-90
 
 ## GRAPH:
 
-<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+<img width="907" height="551" alt="image" src="https://github.com/user-attachments/assets/66c5c9d9-5422-4e90-b458-cf967b7286e7" />
 
 The frequency falls as L<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{L_{eq}}\) predicts.
 
