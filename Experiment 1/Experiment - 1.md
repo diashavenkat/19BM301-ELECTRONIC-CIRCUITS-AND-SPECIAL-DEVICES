@@ -90,12 +90,14 @@ Where:
 | 7 | 0.7 | 15.8 | 4.2 | 28.0 |
 
 ## Model Graph
-<img width="1217" height="682" alt="image" src="https://github.com/user-attachments/assets/35821f02-4555-4132-b809-f0eb9d64fe9f" />
+<img width="890" height="366" alt="image" src="https://github.com/user-attachments/assets/f1131026-57a1-49fb-8c6b-65dde5becca2" />
+
 
 
 ## Graph (plotted from observed readings)
 
-<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
+<img width="1217" height="682" alt="image" src="https://github.com/user-attachments/assets/5737ea19-a426-48c9-a226-7c1335d3c291" />
+
 
 ## Calculations
 
